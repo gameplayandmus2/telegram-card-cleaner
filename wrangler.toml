@@ -1,0 +1,18 @@
+name = "telegram-card-cleaner"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+DELETE_DELAY_MINUTES = "5"
+# Optional: negative numeric group ID (e.g. -1001234567890).
+ALLOWED_CHAT_ID = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "telegram-card-cleaner-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["* * * * *"]

@@ -1,0 +1,15 @@
+{
+  "name": "telegram-card-cleaner",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "logs": "wrangler tail",
+    "webhook": "node --env-file=.dev.vars scripts/webhook.mjs"
+  },
+  "devDependencies": { "wrangler": "^4.97.0" }
+}
